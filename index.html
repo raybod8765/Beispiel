@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+h1, li, span, h2{font-size: 1.25em;}
+body{color:#fff; background-color:#000; font-family: sans-serif;}
+div{background-color:#222;}
+.div{width:50%; height: 50vh; border-radius:25px; margin: 20px;}
+footer{width:100%; height: 10vh; border-radius:25px; margin: 0; background-color:#222; display: flex; align-items: center;}
+.h6{margin-left: 30px;}
+button, a{background-color:black; color:white; text-decoration: none; border: 2px solid white; border-radius: 20px;}
+button:hover, button.active, a:hover, a.active{background-color:#333; color:white; text-decoration: none; border: 2px solid white; border-radius: 20px;}
+</style>
+</head>
+<body>
+<button onclick="redirect()">Dieses System geht zu Google, wenn es gedrückt wird!</button>
+<a href="https://www.google.com/">Das ist ein leichteres System!</a>
+<div class="div">
+<ul>
+<br>
+<br>
+<span>Liste mit Stichpunkte:</span><br>
+<span>Heute</span>
+<li>Hausaufgaben schreiben</li>
+<li>Spielen</li>
+<li>Lernen</li>
+<li>Schlafen</li>
+</ul>
+<ol>
+<span>Nummerierte Liste:</span><br>
+<span>Heute</span>
+<li>Hausaufgaben schreiben</li>
+<li>Spielen</li>
+<li>Lernen</li>
+<li>Schlafen</li>
+</ol>
+</div>
+<h1>Gro(ss) oder klein?</h1>
+<h2>Gro(ss) oder klein?</h2>
+<h3>Gro(ss) oder klein?</h3>
+<h4>Gro(ss) oder klein?</h4>
+<h5>Gro(ss) oder klein?</h5>
+<h6>Gro(ss) oder klein?</h6>
+<img src="https://cdn-icons-png.flaticon.com/128/281/281764.png">Google!!!! <!--braucht kein "</img>"!-->
+<br><br>
+<footer>
+<h6 class="h6">Text z.B. &copy;2026 Google LLC.</h6>
+</footer>
+<script>
+function redirect(){
+window.location.href='https://www.google.com/'
+}
+</script>
+</body>
+</html>
